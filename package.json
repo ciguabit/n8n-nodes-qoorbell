@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-qoorbell",
-	"version": "0.1.1",
+	"version": "0.1.2",
 	"description": "n8n nodes for Qoorbell, the QR doorbell: manage QRs and read rings, chats, orders and form answers, and start workflows when somebody rings.",
 	"license": "MIT",
 	"homepage": "https://dev.qoorbell.com/docs/n8n/",
@@ -18,8 +18,8 @@
 		"qr"
 	],
 	"author": {
-		"name": "Qoorbell",
-		"email": "legal@qoorbell.com"
+		"name": "Ciguabit S.R.L. (Qoorbell)",
+		"email": "admin@ciguabit.com"
 	},
 	"engines": {
 		"node": ">=22"
